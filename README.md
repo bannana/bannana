@@ -24,7 +24,13 @@
     <img alt="github contribution snake" src="https://cdn.jsdelivr.net/gh/bannana/bannana@main/dist/github-contribution-grid-snake.svg" />
   </picture>
 </div>
+
 ---
+
+
+
+https://github.com/user-attachments/assets/42bd9d41-748b-459d-8676-884eb2768420
+
 
 ### 🧰 Tech Stack
 
